@@ -3,11 +3,11 @@
 
 ### Object Prototypes
 
-* Dann <br/>
+* [Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object) <br/>
 Neural Network Object.
 
-* Layer <br/>
+* [Layer](https://github.com/matiasvlevi/Dann/wiki/Layer-Object) <br/>
 Hidden layers used by a Dann model & Pooling layers.
 
-* Matrix <br/>
+* [Matrix](https://github.com/matiasvlevi/Dann/wiki/Matrix-Object)<br/>
 Matrices Objects used by Dann models
