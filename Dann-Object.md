@@ -97,7 +97,7 @@ Layer size, the number of neurons in the layer.
 <br/>
 
 * activation <br/>
-Takes a string of the activation function's name. If left empty, the activation function will be set to ``'sigmoid'`` by default. See available activation functions [Here](https://github.com/matiasvlevi/Dann/wiki/Adding-custom-activation-functions).
+Takes a string of the activation function's name. If left empty, the activation function will be set to ``'sigmoid'`` by default. See available activation functions [Here](https://github.com/matiasvlevi/Dann/wiki/Activation-functions).
 
 <br/>
 
@@ -118,7 +118,7 @@ The maximum range value.
 Sets the activation function of the output
 
 * activation <br/>
-Takes a string of the activation function's name. If this function is not called, the activation function will be set to 'sigmoid' by default. See available activation functions here.
+Takes a string of the activation function's name. If this function is not called, the activation function will be set to 'sigmoid' by default. See available activation functions [Here](https://github.com/matiasvlevi/Dann/wiki/Activation-functions).
 
 <br/>
 
@@ -126,7 +126,7 @@ Takes a string of the activation function's name. If this function is not called
 Set the loss function of the model
 
 * lossfunc <br/>
-Takes a string of the loss function's name. If this function is not called, the loss function will be set to 'mse' by default. See available loss functions here.
+Takes a string of the loss function's name. If this function is not called, the loss function will be set to 'mse' by default. See available loss functions [Here](https://github.com/matiasvlevi/Dann/wiki/Loss-functions).
 
 <br/>
 
