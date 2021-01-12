@@ -1,4 +1,3 @@
-# Matrix Object
 
 #### Contructor( rows , cols )
 When you create a matrix, you need to specify the number of rows & the number of columns.
