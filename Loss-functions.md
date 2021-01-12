@@ -8,7 +8,7 @@ Binary Cross Entropy Loss. This function is common in machine learning especiall
 
 Definition:
 
-<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =-\frac{1}{n}\sum\limits_{i=0}^n \left ( y_i\log(\hat{y_i})+(1-y_i)\log(1-\hat{y_i }) \right )}" />
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =-\frac{1}{n}\sum\limits_{i=0}^n \left ( y_i\log(\hat{y_i})+(1-y_i)\log(1-\hat{y_i }) \right)}" />
 
 ### mse
 Mean Squared Error, this is one of the most commonly used loss functions in deep learning. This function determines a loss value by averaging the square of the difference between the predicted and desired output. It is also the default value for a Dannjs model.
@@ -31,7 +31,7 @@ Root Mean Squared Error, this function is the root of an mse output.
 
 Definition:
 
-<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\sqrt{\frac{1}{n}\sum\limits_{i=0}^n \left ( y_i- \hat{y_i } \right )^2}}" />
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\sqrt{MSE(y,\hat{y})}" />
 
 ### mae
 Mean Absolute Error, this function determines the loss value by averaging the absolute difference between predicted and desired output.
