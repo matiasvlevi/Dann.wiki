@@ -1,5 +1,5 @@
 <br/>
-Activation functions written below are provided as default, see how to add more
+Activation functions written below are provided as default, see [how to add more](https://github.com/matiasvlevi/Dann/wiki/Adding-custom-activation-functions)
 
 ### sigmoid
 Sigmoid is the default activation function. This function outputs a value in the range
