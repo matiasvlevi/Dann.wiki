@@ -1,1 +1,50 @@
-activations:
+<br/>
+Activation functions written below are provided as default, see how to add more
+
+### sigmoid
+Sigmoid is the default activation function. This function outputs a value in the range
+
+
+Definition:
+
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white}\sigma (x)=\frac{1}{1+e^{-x}}}" />
+
+### reLU
+reLU activation function. This activation function is easy to compute since it does not require heavy calculations. This function outputs values in a range
+
+
+Definition:
+
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} R(x) = \begin{Bmatrix} x ,& x > 0 \\ 0 ,& x\leq 0 \end{Bmatrix}}" />
+
+### leakyReLU
+Similar to reLU, this activation function is easy to compute. It also allows the output to be negative which solves the "dying reLU neuron" problem. This function outputs values in a range
+
+
+Definition:
+
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} R(x) = \begin{Bmatrix} x ,& x > 0 \\ 0.01x ,& x\leq 0 \end{Bmatrix}}" />
+
+### tanH
+This activation function shares a lot of similarities with sigmoid. Unlike sigmoid,  outputs a value in the range
+
+
+Definition:
+
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} \tanh(x)=\frac{\left(e^{x}-e^{-x}\right)}{\left(e^{x}+e^{-x}\right)}}" />
+
+### siLU
+This activation function is a sigmoid's output multiplied by . SiLU shares a lot of similarities with leakyReLU, exept the function outputs a negative value for a range of  instead of
+
+
+Definition:
+
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} S(x)= x\sigma(x) = \frac{x}{1+e^{-x}}}" />
+
+
+### leakySigmoid
+This is an experimental function, it is very simiar to . Unlike , this function outputs a value in the range
+
+Definition:
+
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white}\varsigma(x)=\frac{100+x\left(e^{-x}+1\right)}{100\left(e^{-x}+1\right)}}" />
