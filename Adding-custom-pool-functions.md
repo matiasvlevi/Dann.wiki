@@ -1,5 +1,6 @@
 <br/>
 Pool functions are stored in an Object value named `'poolFuncs'`. To add your own function, add a new Object property referencing the function you want to add.
+<br/><br/>
 
 ```js
 poolFuncs.name = function;
