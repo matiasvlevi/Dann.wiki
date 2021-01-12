@@ -1,6 +1,4 @@
 
-# Dann Object
-
 #### Contructor( inputSize , outputSize )
 When you create a neural network, you need to specify the size of the input & output layers.
 
