@@ -1,7 +1,7 @@
 # Loss Functions
 loss functions written below are provided as default by dannjs, see [how to add more](https://github.com/matiasvlevi/Dann/wiki/Adding-custom-loss-functions)
 
-These functions are represented below with `y` being the dannjs model predictions and `yhat` being the target values. The value `n` represents the length of the target list.
+These functions are represented below with `yhat` being the dannjs model predictions and `y` being the target values. The value `n` represents the length of the target list.
 
 ### bce
 Binary Cross Entropy Loss. This function is common in machine learning especially for classification tasks.
