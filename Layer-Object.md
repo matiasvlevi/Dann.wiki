@@ -23,7 +23,7 @@ The number of jumps the sample is going to perform for each iteration.
 <br/>
 
 * pickFunc <br/>
-The function this pooling layer uses to process a sample as an array into a numeric output. ex: avgpool, maxpool. See how you can add your custom pool functions [Here](https://github.com/matiasvlevi/Dann/wiki/Adding-custom-pool-functions).
+The function this pooling layer uses to process a sample as an array into a numeric output. ex: avgpool, maxpool. See available pooling functions [Here](https://github.com/matiasvlevi/Dann/wiki/pool-functions).
 <br/>
 
 ### Functions
