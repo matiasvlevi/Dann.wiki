@@ -27,8 +27,9 @@ This is the most recent loss value of the model. If the model has never been tra
 ### Functions
 <br/>
 
+---
 
-#### feedForward( input , options );
+### feedForward( input , options );
 This function feeds data through the model to obtain an output.
 
 
@@ -40,6 +41,12 @@ Takes an array of inputs to feed forward through the network.
 * options (optional) <br/>
 An object including specific properties.
 
+| Property 	| Type 	| Function 	|
+|-	|-	|-	|
+| log 	| Boolean 	| If set to true, it will log a report in the console. 	|
+| table 	| Boolean 	| If the 'log' option is set to true, setting this value to true will print the arrays of this function in tables. 	|
+| mode<br>* for development 	| String 	| When gpu support will be implemented, specifing the string 'gpu' as opposed to 'cpu' will run the function on a kernel. This funtionality is not yet implemented 	|
+
 <br/>
 
 * returns <br/>
@@ -47,7 +54,11 @@ Returns an array of outputs
 
 <br/>
 
-#### backpropagate( input , target , options );
+
+---
+
+
+### backpropagate( input , target , options );
 Train the model's weights.
 
 * input <br/>
@@ -63,10 +74,21 @@ Takes an array of desired outputs.
 * options (optional) <br/>
 An object including specific properties.
 
+| Property 	| Type 	| Function 	|
+|-	|-	|-	|
+| log 	| Boolean 	| If set to true, it will log a report in the console. 	|
+| table 	| Boolean 	| If the 'log' option is set to true, setting this value to true will print the arrays of this function in tables. 	|
+| saveLoss 	| Boolean 	| Whether or not to save the losses in the neural network object. After a lot of training, carrying loss data in the neural network object gets heavy, this is why it is set to false by default. 	|
+| mode<br>* for development 	| String 	| When gpu support will be implemented, specifing the string 'gpu' as opposed to 'cpu' will run the function on a kernel. This funtionality is not yet implemented 	|
+
+
 <br/>
 
 
-#### mutateRandom( range , probability );
+---
+
+
+### mutateRandom( range , probability );
 This function mutates each weights randomly. This is for Neuroevolution tasks.
 
 
@@ -80,7 +102,11 @@ The probability of a weight being affected by a random mutation. Ranging from 0 
 
 <br/>
 
-#### mutateAdd( percent );
+
+---
+
+
+### mutateAdd( percent );
 This function mutates the weights. This is for Neuroevolution tasks.
 
 * percent <br/>
@@ -88,7 +114,7 @@ This will multiply by percent and add to each weight.
 
 <br/>
 
-#### addHiddenLayer( size , activation );
+### addHiddenLayer( size , activation );
 Adds one hidden layer.
 
 * size <br/>
@@ -101,7 +127,9 @@ Takes a string of the activation function's name. If left empty, the activation 
 
 <br/>
 
-#### makeWeights( min , max );
+---
+
+### makeWeights( min , max );
 Creates the weights. This function should be called after all the hidden layers were added. The optional parameters determine the range in which starting weights are going to be set randomly. If no arguments are specified, weights are going to be set in between -1 and 1.
 
 * min (optional) <br/>
@@ -114,7 +142,9 @@ The maximum range value.
 
 <br/>
 
-#### outputActivation( activation );
+---
+
+### outputActivation( activation );
 Sets the activation function of the output
 
 * activation <br/>
@@ -122,7 +152,9 @@ Takes a string of the activation function's name. If this function is not called
 
 <br/>
 
-#### setLossFunction( lossfunc );
+---
+
+### setLossFunction( lossfunc );
 Set the loss function of the model
 
 * lossfunc <br/>
@@ -130,22 +162,38 @@ Takes a string of the loss function's name. If this function is not called, the 
 
 <br/>
 
-#### log( options );
+---
+
+### log( options );
 Displays information about the model in the console.
 
 * options (optional) <br/>
 An object including specific properties.
 
-<br/>
+| Property 	| Type 	| Function 	|
+|-	|-	|-	|
+| details 	| Boolean 	| If set to true, the function will log more advanced details about the model. 	|
+| decimals 	| integer 	| The number of decimals the logged data is going to have. It is set to 3 by default. 	|
+| table 	| Boolean 	| Whether or not we want to print our matrices in the form of a table or Matrix object log. 	|
+| gradients 	| Boolean 	| If this is set to true, the the function will log the gradients of the model. 	|
+| biases 	| Boolean 	| If this is set to true, the the function will log the biases of the model. 	|
+| weights 	| Boolean 	| If this is set to true, the the function will log the weights of the model. 	|
+| struct 	| Boolean 	| If this is set to true, the the function will log the structure of the model. 	|
+| errors 	| Boolean 	| If this is set to true, the the function will log the errors of the model. 	|
+| misc 	| Boolean 	| If this is set to true, the the function will log the loss of the model, the learning rate of the model and the loss function (the learning rate could also be logged as console.log(Dann.lr)). 	|
 
-#### save( name );
+<br/><br/>
+
+---
+
+### save( name );
 
 
 ##### CDN version
 saves a name.json file containing information about the network and its current state. When the function is called, a local file dialogue is opened by the browser.
 
 
-#### save( name );
+### save( name );
 
 
 ##### Node version
@@ -153,14 +201,16 @@ saves a json file containing information about the network and its current state
 
 <br/>
 
-#### load();
+---
+
+### load();
 
 
 ##### CDN version
 When this function is called, an input tag requesting a file appears on screen. When clicked, it opens a local file dialogue. Once the appropriate file is selected the dann data automatically uploads. The filename argument is not required for this version since the browser dialog takes care of it.
 
 
-#### load( name , callback );
+### load( name , callback );
 
 
 ##### Node version
