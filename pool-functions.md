@@ -11,7 +11,7 @@ Averages values in the list.
 
 Definition:
 
-<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} P(k) = \frac{1}{n} \sum (k)}" />
+<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} P(k) = \frac{1}{n}\sum k_i}" />
 
 <br/>
 
