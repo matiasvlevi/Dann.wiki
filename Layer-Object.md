@@ -1,8 +1,18 @@
+#### Import
+```js
+const Layer = require('dannjs').layer;
+```
+
+<br/>
 
 #### Contructor( type , inputSize , sampleSize , stride )
 When you create a pooling layer you need to specify the number of input size, the sample size & the stride.
 
+```js
+const l1 = new Layer('avgpool',16,2,2);
+```
 
+<br/>
 
 ### Object Properties
 
