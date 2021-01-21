@@ -50,7 +50,7 @@ An object including specific properties.
 <br/>
 
 * returns <br/>
-Returns an array of outputs
+an array of outputs
 
 <br/>
 
