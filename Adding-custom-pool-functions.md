@@ -3,16 +3,16 @@ Pool functions are stored in an Object value named `'poolFuncs'`. To add your ow
 <br/><br/>
 
 ```js
-poolFuncs.name = function;
+poolfuncs.name = function;
 ```
 
 Here's an example with the pre-existing 'avgpool' pool function under a different name:
 
 ```js
 const dn = require('dannjs');     //nodejs only
-const poolFuncs = dn.poolFuncs;   //nodejs only
+const poolfuncs = dn.poolfuncs;   //nodejs only
 
-poolFuncs.myCustomFunc = function (arr) {
+poolfuncs.myCustomFunc = function (arr) {
     let sum = 0;
     let len = arr.length;
     for (let i = 0; i < len; i++) {
