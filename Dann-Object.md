@@ -229,6 +229,7 @@ const nn =  new Dann(2,1);
 nn.addHiddenLayer(4,'tanH');
 nn.outputActivation('sigmoid');
 nn.makeWeights();
+nn.lr = 0.1;
 
 // feeding data to the model before training
 nn.feedForward([0,0],{log:true});
