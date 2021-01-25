@@ -213,10 +213,14 @@ ex:
 ```js
 const nn = new Dann();
 //opens a DOM file selector
-nn.load('nn',function () {
-    console.log('Successfully loaded the Dann model');
+nn.load('nn',function(err) {
+    if (err) {
+        console.log('Error loading the Dann model');
+    } else {
+        console.log('Successfully loaded the Dann model');
+        nn.log();
+    }
 });
-nn.log();
 ```
 
 ### load( name , callback );
