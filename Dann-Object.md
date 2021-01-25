@@ -203,12 +203,21 @@ saves a json file containing information about the network and its current state
 
 ---
 
-### load();
+### load(varname,callback);
 
 
 ##### CDN version
 When this function is called, an input tag requesting a file appears on screen. When clicked, it opens a local file dialogue. Once the appropriate file is selected the dann data automatically uploads. The filename argument is not required for this version since the browser dialog takes care of it.
 
+ex:
+```js
+const nn = new Dann();
+//opens a DOM file selector
+nn.load('nn',function () {
+    console.log('Successfully loaded the Dann model');
+});
+nn.log();
+```
 
 ### load( name , callback );
 
