@@ -209,6 +209,12 @@ saves a json file containing information about the network and its current state
 ##### CDN version
 When this function is called, an input tag requesting a file appears on screen. When clicked, it opens a local file dialogue. Once the appropriate file is selected the dann data automatically uploads. The filename argument is not required for this version since the browser dialog takes care of it.
 
+* varname <br/>
+The name of the variable that holds the dann model.
+
+* callback<br/>
+A function to be called when the model finished loading.
+
 ex:
 ```js
 const nn = new Dann();
@@ -228,6 +234,25 @@ nn.load('nn',function(err) {
 
 ##### Node version
 Load a previously saved json file from ./savedDanns/. If the network's architechture is not the same, it is going to overwrite the Dann object.
+
+* name<br/>
+The name of the saved directory that holds the dann model.
+
+* callback<br/>
+A function to be called when the model finished loading.
+
+ex:
+```js
+const nn = new Dann();
+nn.load('savedname',function(err) {
+    if (err) {
+        console.log('Error loading the Dann model');
+    } else {
+        console.log('Successfully loaded the Dann model');
+        nn.log();
+    }
+});
+```
 
 <br/>
 
