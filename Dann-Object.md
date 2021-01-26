@@ -22,12 +22,41 @@ This is an empty value. This is meant for you to increase whenever you have comp
 
 * loss <br/>
 This is the most recent loss value of the model. If the model has never been trained before, this value will be set to 0.
+<br/><br/>
+
+### Example
+
+Here is a nerural network training to solve XOR:
+```js
+const Dann = require('dannjs').dann;  //nodejs only
+
+// XOR neural network
+const nn =  new Dann(2,1);
+nn.addHiddenLayer(4,'tanH');
+nn.outputActivation('sigmoid');
+nn.makeWeights();
+nn.lr = 0.1;
+
+// feeding data to the model before training
+nn.feedForward([0,0],{log:true});
+
+// training the model
+const epoch = 10000;
+for (let e = 0; e < epoch; e++) {
+    nn.backpropagate([0,0],[0]);
+    nn.backpropagate([1,1],[0]);
+    nn.backpropagate([0,1],[1]);
+    nn.backpropagate([1,0],[1]);
+}
+
+// feeding data to the model after training
+nn.feedForward([0,0],{log:true});
+```
 
 <br/><br/>
-### Functions
+# Functions
 <br/>
 
----
 
 ### feedForward( input , options );
 This function feeds data through the model to obtain an output.
@@ -113,6 +142,8 @@ This function mutates the weights. This is for Neuroevolution tasks.
 This will multiply by percent and add to each weight.
 
 <br/>
+
+---
 
 ### addHiddenLayer( size , activation );
 Adds one hidden layer.
@@ -256,31 +287,3 @@ nn.load('savedname',function(err) {
 
 <br/>
 
-# Examples
-
-Here is a nerural network solving XOR:
-```js
-const Dann = require('dannjs').dann;  //nodejs only
-
-// XOR neural network
-const nn =  new Dann(2,1);
-nn.addHiddenLayer(4,'tanH');
-nn.outputActivation('sigmoid');
-nn.makeWeights();
-nn.lr = 0.1;
-
-// feeding data to the model before training
-nn.feedForward([0,0],{log:true});
-
-// training the model
-const epoch = 10000;
-for (let e = 0; e < epoch; e++) {
-    nn.backpropagate([0,0],[0]);
-    nn.backpropagate([1,1],[0]);
-    nn.backpropagate([0,1],[1]);
-    nn.backpropagate([1,0],[1]);
-}
-
-// feeding data to the model after training
-nn.feedForward([0,0],{log:true});
-```
