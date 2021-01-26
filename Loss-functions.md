@@ -23,7 +23,7 @@ Definition:
 <br/><br/>
 
 ### mce
-Mean Cubed Error, this is an experimental function. The aim is to let the loss value have more gradient with near 0 values, cubing a number can output a negative value this explains the `|x|`.
+Mean Cubed Error, this is an experimental function. Cubing a number can output a negative value, this explains the `|x|`.
 
 Definition:
 
