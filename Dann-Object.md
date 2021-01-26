@@ -26,7 +26,7 @@ This is the most recent loss value of the model. If the model has never been tra
 
 ### Example
 
-Here is a nerural network training to solve XOR:
+Here is a neural network training to solve XOR:
 ```js
 const Dann = require('dannjs').dann;  //nodejs only
 
