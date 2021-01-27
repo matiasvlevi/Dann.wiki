@@ -99,8 +99,8 @@ Options on how to log the matrix.
 
 | Property 	| Type 	| Function 	|
 |:-:	|:-:	|-	|
-| decimals 	| integer 	| The number of decimals the logged data is going to have. It is set to 3 by default. 	|
-| Table 	| boolean 	| Whether or not we want to print our matrix in the form of a table or a normal Matrix object log. 	|
+| decimals 	| Integer 	| The number of decimals the logged data is going to have. It is set to 3 by default. 	|
+| Table 	| Boolean 	| Whether or not we want to print our matrix in the form of a table or a normal Matrix object log. 	|
 
 <br/>
 
