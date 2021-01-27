@@ -1,6 +1,6 @@
 <br/>
 
-Similarly to Loss & pool functions, Activation functions are stored in an Object value named `'activations'`. In order to backpropagate the model, you'll need to add the derivative of your activation function under the same name with a `'_d'` added to it.
+Similarly to Loss & pool functions, Activation functions are stored in an Object value named `activations`. In order to backpropagate the model, you'll need to add the derivative of your activation function under the same name with a `'_d'` added to it.
 
 ```js
 activations.name = function;
