@@ -1,6 +1,7 @@
 <br/>
-Pool functions are stored in an Object value named `'poolFuncs'`. To add your own function, add a new Object property referencing the function you want to add.
-<br/><br/>
+
+Pool functions are stored in an Object value named `poolfuncs` . To add your own function, add a new Object property referencing the function you want to add.
+
 
 ```js
 poolfuncs.name = function;
@@ -37,3 +38,4 @@ An array used to compute a numeric value as an output.
 * returns <br/>
 A numeric value
 <br/><br/><br/>
+
