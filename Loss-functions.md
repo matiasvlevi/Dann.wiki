@@ -1,4 +1,4 @@
-loss functions written below are provided as default by dannjs, see [how to add more](https://github.com/matiasvlevi/Dann/wiki/Adding-custom-loss-functions)
+Loss functions written below are provided as default by dannjs, see [how to add more](https://github.com/matiasvlevi/Dann/wiki/Adding-custom-loss-functions)
 
 These functions are represented below with `yhat` being the dannjs model predictions and `y` being the target values. The value `n` represents the length of the model's output array.
 
@@ -8,8 +8,10 @@ These functions are represented below with `yhat` being the dannjs model predict
 Binary Cross Entropy Loss. This function is common in machine learning especially for classification tasks.
 
 Definition:
-
-<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =-\frac{1}{n}\sum\limits_{i=0}^n \left ( y_i\log(\hat{y_i})+(1-y_i)\log(1-\hat{y_i }) \right)}" />
+<br/>
+<p align="center">
+    <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =-\frac{1}{n}\sum\limits_{i=0}^n \left ( y_i\log(\hat{y_i})+(1-y_i)\log(1-\hat{y_i }) \right)}" />
+</p>
 
 <br/><br/>
 
@@ -17,8 +19,10 @@ Definition:
 Mean Squared Error, this is one of the most commonly used loss functions in deep learning. This function determines a loss value by averaging the square of the difference between the predicted and desired output. It is also the default value for a Dannjs model.
 
 Definition:
-
-<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\frac{1}{n}\sum\limits_{i=0}^n \left ( y_i- \hat{y_i } \right )^2}" />
+<br/>
+<p align="center">
+    <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\frac{1}{n}\sum\limits_{i=0}^n \left ( y_i- \hat{y_i } \right )^2}" />
+</p>
 
 <br/><br/>
 
@@ -26,8 +30,10 @@ Definition:
 Mean Cubed Error, this is an experimental function. Cubing a number can output a negative value, this explains the `|x|`.
 
 Definition:
-
-<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\frac{1}{n}\sum\limits_{i=0}^n \left  |y_i- \hat{y_i } \right|^3}" />
+<br/>
+<p align="center">
+    <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\frac{1}{n}\sum\limits_{i=0}^n \left  |y_i- \hat{y_i } \right|^3}" />
+</p>
 
 <br/><br/>
 
@@ -35,8 +41,10 @@ Definition:
 Root Mean Squared Error, this function is the root of an mse output.
 
 Definition:
-
-<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\sqrt{MSE(y,\hat{y})}" />
+<br/>
+<p align="center">
+    <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\sqrt{MSE(y,\hat{y})}" />
+</p>
 
 <br/><br/>
 
@@ -44,8 +52,12 @@ Definition:
 Mean Absolute Error, this function determines the loss value by averaging the absolute difference between predicted and desired output.
 
 Definition:
+<br/>
+<p align="center">
+    <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\frac{1}{n}\sum\limits_{i=0}^n \left | y_i- \hat{y_i } \right |}" />
+</p>
 
-<img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\frac{1}{n}\sum\limits_{i=0}^n \left | y_i- \hat{y_i } \right |}" />
+<br/><br/>
 
 <br/><br/>
 
@@ -53,8 +65,11 @@ Definition:
 Mean Bias Error, this function determines a loss value by averaging the raw difference between the predicted and desired output. The output of this function can be negative, which makes this function less preferable than others.
 
 Definition:
-
+<br/>
+<p align="center">
 <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} H(y,\hat{y}) =\frac{1}{n}\sum\limits_{i=0}^n \left ( y_i- \hat{y_i } \right )}" />
+
+</p>
 
 <br/><br/>
 
@@ -62,7 +77,23 @@ Definition:
 Log Cosh Loss, this function determines a loss value by averaging the  of the difference between the predicted and desired output.
 
 Definition:
+<br/>
+<p align="center">
+    <img src="https://latex.codecogs.com/svg.latex?\%20\color{white}H(y,\hat{y})%20=\frac{1}{n}\sum\limits_{i=0}^n%20\log{(\cosh{\left%20(%20y_i-%20\hat{y_i%20}%20\right%20)})}" />
+</p>
 
-<img src="https://latex.codecogs.com/svg.latex?\%20\color{white}H(y,\hat{y})%20=\frac{1}{n}\sum\limits_{i=0}^n%20\log{(\cosh{\left%20(%20y_i-%20\hat{y_i%20}%20\right%20)})}" />
+
+<br/><br/>
+
+### mael
+Mean absolute exponential loss, this activaiton function is similar to `mae` but it offers a faster descent when approximately `x = [-30.085,30.085] `.
+
+Definition:
+<br/>
+<p align="center">
+    <img align="center" src="https://latex.codecogs.com/svg.latex?\%20\color{white}g(x)%20=%20\frac{-x%20(e^{-x}%20-1)}{e^{-x}+1}" />
+    <br/><br/>
+    <img src="https://latex.codecogs.com/svg.latex?\%20\color{white}H(y,\hat{y})%20=%20\sum_{i=0}^{n}%20g(y_i%20-%20\hat{y_i})" />
+</p>
 
 <br/><br/>
