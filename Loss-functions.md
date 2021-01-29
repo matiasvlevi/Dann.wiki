@@ -93,7 +93,7 @@ Definition:
 <p align="center">
     <img align="center" src="https://latex.codecogs.com/svg.latex?\%20\color{white}g(x)%20=%20\frac{-x%20(e^{-x}%20-1)}{e^{-x}+1}" />
     <br/><br/>
-    <img src="https://latex.codecogs.com/svg.latex?\%20\color{white}H(y,\hat{y})%20=%20\sum_{i=0}^{n}%20g(y_i%20-%20\hat{y_i})" />
+    <img src="https://latex.codecogs.com/svg.latex?\%20\color{white}H(y,\hat{y})%20=\frac{1}{n}%20\sum_{i=0}^{n}%20g(y_i%20-%20\hat{y_i})" />
 </p>
 
 <br/><br/>
