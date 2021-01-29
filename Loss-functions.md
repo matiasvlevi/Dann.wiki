@@ -97,3 +97,11 @@ Definition:
 </p>
 
 <br/><br/>
+
+# Graph
+
+Here is the graphed loss functions. The value `x` is the difference between `y`  and `yhat`
+
+<img src="https://dannjs.org/images/lossgraph.png" />
+
+<br/><br/>
