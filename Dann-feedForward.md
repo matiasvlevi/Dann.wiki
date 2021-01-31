@@ -5,12 +5,12 @@ This function feeds data through the model to obtain an output.
 
 
 - #### input <br/>
-Takes an array of input data.
+    Takes an array of input data.
 
 <br/>
 
 - #### options (optional) <br/>
-An object including specific properties.
+    An object including specific properties.
 ###### Properties
 | Property 	| Type 	| Function 	|
 |-	|-	|-	|
@@ -22,6 +22,6 @@ An object including specific properties.
 <br/>
 
 - #### returns <br/>
-an array of output predictions.
+    an array of output predictions.
 
 <br/>
