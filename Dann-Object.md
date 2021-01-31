@@ -31,30 +31,30 @@ This is the most recent loss value of the model. If the model has never been tra
 <br/>
 
 - #### Model Creation
-[addHiddenLayer]() <br/>
-[outputActivation]() <br/>
-[makeWeights]() <br/>
-[setLossFunction]()
+[addHiddenLayer](https://github.com/matiasvlevi/Dann/wiki/addHiddenLayer) <br/>
+[outputActivation](https://github.com/matiasvlevi/Dann/wiki/outputActivation) <br/>
+[makeWeights](https://github.com/matiasvlevi/Dann/wiki/makeWeights) <br/>
+[setLossFunction](https://github.com/matiasvlevi/Dann/wiki/setLossFunction)
 
 
 - #### Model Interaction
-[feedForward]()<br/>
-[backpropagate]()
+[feedForward](https://github.com/matiasvlevi/Dann/wiki/feedForward)<br/>
+[backpropagate](https://github.com/matiasvlevi/Dann/wiki/backpropagate)
 
 - #### Weight Mutations
-[mutateAdd]()<br/>
-[mutateRandom]()
+[mutateAdd](https://github.com/matiasvlevi/Dann/wiki/mutateAdd)<br/>
+[mutateRandom](https://github.com/matiasvlevi/Dann/wiki/mutateRandom)
 
 - #### Saving & Loading
-[save (Browser) ]()<br/>
-[save (Nodejs)]()<br/>
-[load (Browser)]()<br/>
-[load (Nodejs)]()
+[save (Browser) ](https://github.com/matiasvlevi/Dann/wiki/save-(Browser))<br/>
+[save (Nodejs)](https://github.com/matiasvlevi/Dann/wiki/save-(Node))<br/>
+[load (Browser)](https://github.com/matiasvlevi/Dann/wiki/Load-(Browser))<br/>
+[load (Nodejs)](https://github.com/matiasvlevi/Dann/wiki/Load-(Node))
 
 
 
 - #### Debug
-[log]()
+[log](https://github.com/matiasvlevi/Dann/wiki/Dann.log)
 
 <br/>
 
