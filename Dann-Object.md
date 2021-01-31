@@ -235,7 +235,7 @@ saves a json file containing information about the network and its current state
 
 ---
 
-### load(varname,callback);
+### load( varname , domID ,callback );
 
 
 ##### CDN version
@@ -244,6 +244,9 @@ When this function is called, an input tag requesting a file appears on screen. 
 * varname <br/>
 The name of the variable that holds the dann model.
 
+* domID <br/>
+The ID of the HTML element in which to place the `<input>` element. If left undefined, the `<input>` element is appended to the `<body>`.
+
 * callback<br/>
 A function to be called when the model finished loading.
 
@@ -251,7 +254,7 @@ ex:
 ```js
 const nn = new Dann();
 //opens a DOM file selector
-nn.load('nn',function(err) {
+nn.load('nn',undefined,function(err) {
     if (err) {
         console.log('Error loading the Dann model');
     } else {
@@ -287,4 +290,3 @@ nn.load('savedname',function(err) {
 ```
 
 <br/>
-
