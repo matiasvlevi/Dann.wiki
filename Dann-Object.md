@@ -27,25 +27,25 @@ This is an empty value. This is meant for you to increase whenever you have comp
 This is the most recent loss value of the model. If the model has never been trained before, this value will be set to 0.
 <br/><br/>
 
-### Function properties
+# Function properties
 <br/>
 
-#### Model Creation
+### Model Creation
 - [addHiddenLayer](https://github.com/matiasvlevi/Dann/wiki/addHiddenLayer) <br/>
 - [outputActivation](https://github.com/matiasvlevi/Dann/wiki/outputActivation) <br/>
 - [makeWeights](https://github.com/matiasvlevi/Dann/wiki/makeWeights) <br/>
 - [setLossFunction](https://github.com/matiasvlevi/Dann/wiki/setLossFunction)
 
 
-#### Model Interaction
+### Model Interaction
 - [feedForward](https://github.com/matiasvlevi/Dann/wiki/feedForward)<br/>
 - [backpropagate](https://github.com/matiasvlevi/Dann/wiki/backpropagate)
 
-#### Weight Mutations
+### Weight Mutations
 - [mutateAdd](https://github.com/matiasvlevi/Dann/wiki/mutateAdd)<br/>
 - [mutateRandom](https://github.com/matiasvlevi/Dann/wiki/mutateRandom)
 
-#### Saving & Loading
+### Saving & Loading
 - [save (Browser) ](https://github.com/matiasvlevi/Dann/wiki/save-(Browser))<br/>
 - [save (Nodejs)](https://github.com/matiasvlevi/Dann/wiki/save-(Node))<br/>
 - [load (Browser)](https://github.com/matiasvlevi/Dann/wiki/Load-(Browser))<br/>
@@ -53,7 +53,7 @@ This is the most recent loss value of the model. If the model has never been tra
 
 
 
-#### Debug
+### Debug
 - [log](https://github.com/matiasvlevi/Dann/wiki/Dann.log)
 
 <br/>
