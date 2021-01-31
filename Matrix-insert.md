@@ -3,13 +3,13 @@ This function sets a specific value in the matrix.
 
 
 - #### value <br/>
-The value to be inserted into the specified coordinates in the matrix
+    The value to be inserted into the specified coordinates in the matrix
 
 - #### row <br/>
-Column index
+    Column index
 
 - #### col <br/>
-Row index
+    Row index
 
 <br/>
 
