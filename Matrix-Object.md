@@ -28,12 +28,12 @@ const m1 = new Matrix(4,4);
 ### Functions
 
 
-- #### Set values
-[insert](https://github.com/matiasvlevi/Dann/wiki/Matrix-insert) <br/>
-[initiate](https://github.com/matiasvlevi/Dann/wiki/Matrix-initiate) <br/>
-[set](https://github.com/matiasvlevi/Dann/wiki/Matrix-set)
+#### Set values
+- [insert](https://github.com/matiasvlevi/Dann/wiki/Matrix-insert) <br/>
+- [initiate](https://github.com/matiasvlevi/Dann/wiki/Matrix-initiate) <br/>
+- [set](https://github.com/matiasvlevi/Dann/wiki/Matrix-set)
 
-- #### Debug
-[log](https://github.com/matiasvlevi/Dann/wiki/Matrix-log)
+#### Debug
+- [log](https://github.com/matiasvlevi/Dann/wiki/Matrix-log)
 
 <br/><br/><br/>
