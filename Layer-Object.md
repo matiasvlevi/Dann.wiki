@@ -33,6 +33,6 @@ The function this pooling layer uses to process a sample as an array into a nume
 
 ### Functions
 
-- [feed]()
+- [feed](https://github.com/matiasvlevi/Dann/wiki/Layer-feed)
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
