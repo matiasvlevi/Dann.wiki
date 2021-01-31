@@ -1,6 +1,6 @@
-# Dannjs Wiki
+# Dannjs Documentation
 <br/>
-Welcome to the Dannjs Wiki for v2.2.3c/d
+Welcome to the Dannjs Documentation for v2.2.4
 
 
 ### Object Prototypes
