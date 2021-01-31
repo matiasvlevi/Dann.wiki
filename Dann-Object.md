@@ -33,30 +33,30 @@ const nn = new Dann(2,2);
 # Function properties
 
 ### Model Creation
-- [addHiddenLayer](https://github.com/matiasvlevi/Dann/wiki/addHiddenLayer) <br/>
-- [outputActivation](https://github.com/matiasvlevi/Dann/wiki/outputActivation) <br/>
-- [makeWeights](https://github.com/matiasvlevi/Dann/wiki/makeWeights) <br/>
-- [setLossFunction](https://github.com/matiasvlevi/Dann/wiki/setLossFunction)
+- [addHiddenLayer](https://github.com/matiasvlevi/Dann/wiki/Dann-addHiddenLayer) <br/>
+- [outputActivation](https://github.com/matiasvlevi/Dann/wiki/Dann-outputActivation) <br/>
+- [makeWeights](https://github.com/matiasvlevi/Dann/wiki/Dann-makeWeights) <br/>
+- [setLossFunction](https://github.com/matiasvlevi/Dann/wiki/Dann-setLossFunction)
 
 
 ### Model Interaction
-- [feedForward](https://github.com/matiasvlevi/Dann/wiki/feedForward)<br/>
-- [backpropagate](https://github.com/matiasvlevi/Dann/wiki/backpropagate)
+- [feedForward](https://github.com/matiasvlevi/Dann/wiki/Dann-feedForward)<br/>
+- [backpropagate](https://github.com/matiasvlevi/Dann/wiki/Dann-backpropagate)
 
 ### Weight Mutations
-- [mutateAdd](https://github.com/matiasvlevi/Dann/wiki/mutateAdd)<br/>
-- [mutateRandom](https://github.com/matiasvlevi/Dann/wiki/mutateRandom)
+- [mutateAdd](https://github.com/matiasvlevi/Dann/wiki/Dann-mutateAdd)<br/>
+- [mutateRandom](https://github.com/matiasvlevi/Dann/wiki/Dann-mutateRandom)
 
 ### Saving & Loading
-- [save (Browser) ](https://github.com/matiasvlevi/Dann/wiki/save-(Browser))<br/>
-- [save (Nodejs)](https://github.com/matiasvlevi/Dann/wiki/save-(Node))<br/>
-- [load (Browser)](https://github.com/matiasvlevi/Dann/wiki/Load-(Browser))<br/>
-- [load (Nodejs)](https://github.com/matiasvlevi/Dann/wiki/Load-(Node))
+- [save (Browser) ](https://github.com/matiasvlevi/Dann/wiki/Dann-save-(Browser))<br/>
+- [save (Nodejs)](https://github.com/matiasvlevi/Dann/wiki/Dann-save-(Node))<br/>
+- [load (Browser)](https://github.com/matiasvlevi/Dann/wiki/Dann-Load-(Browser))<br/>
+- [load (Nodejs)](https://github.com/matiasvlevi/Dann/wiki/Dann-Load-(Node))
 
 
 
 ### Debug
-- [log](https://github.com/matiasvlevi/Dann/wiki/Dann.log)
+- [log](https://github.com/matiasvlevi/Dann/wiki/Dann-log)
 
 <br/>
 
