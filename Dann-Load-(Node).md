@@ -12,7 +12,9 @@ The name of the saved directory that holds the dann model.
 * callback<br/>
 A function to be called when the model finished loading.
 
-example:
+<br/><br/><br/>
+
+### Example
 ```js
 const nn = new Dann();
 nn.load('savedname',function(err) {
