@@ -14,6 +14,7 @@ Applies a dannData object.
 ```js
 const nn = new Dann(24,4);
 nn.addHiddenLayer(12,'sigmoid');
+nn.makeWeights();
 
 const dannData = nn.dataObject();
 
