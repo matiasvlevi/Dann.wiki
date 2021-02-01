@@ -3,7 +3,7 @@
 # load( varname , domID , callback );
 
 
-### Web Browser
+### Browser
 When this function is called, an input tag requesting a file appears on screen. When clicked, it opens a local file dialogue. Once the appropriate file is selected the dann data automatically uploads. The filename argument is not required for this version since the browser dialog takes care of it.
 
 - #### varname <br/>
