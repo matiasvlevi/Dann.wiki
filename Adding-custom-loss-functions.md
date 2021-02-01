@@ -1,3 +1,4 @@
+[Back to Home](https://github.com/matiasvlevi/Dann/wiki)
 <br/>
 
 Loss functions are stored in an Object value named `lossfuncs`. To add your own function, add a new Object property referencing the function you want to add.
