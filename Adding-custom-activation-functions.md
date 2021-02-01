@@ -8,7 +8,7 @@ activations.name = function;
 activations.name_d = function;
 ```                  
 
-Here's an example with the pre-existing 'sigmoid' activation function:
+Here's an example with the pre-existing `'sigmoid'` activation function:
 ```js
 const dn = require('dannjs');         //nodejs only
 const activations = dn.activations;   //nodejs only
