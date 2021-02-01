@@ -1,6 +1,6 @@
 [Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
-### addHiddenLayer( size , activation );
+# addHiddenLayer( size , activation );
 Adds one hidden layer.
 
 - #### size <br/>
