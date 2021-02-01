@@ -77,6 +77,9 @@ nn.lr = 0.1;
 
 // feeding data to the model before training
 nn.feedForward([0,0],{log:true});
+nn.feedForward([1,1],{log:true});
+nn.feedForward([0,1],{log:true});
+nn.feedForward([1,0],{log:true});
 
 // training the model
 const epoch = 10000;
@@ -89,4 +92,7 @@ for (let e = 0; e < epoch; e++) {
 
 // feeding data to the model after training
 nn.feedForward([0,0],{log:true});
+nn.feedForward([1,1],{log:true});
+nn.feedForward([0,1],{log:true});
+nn.feedForward([1,0],{log:true});
 ```
