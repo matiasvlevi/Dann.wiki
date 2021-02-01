@@ -1,12 +1,15 @@
+[Back to Matrix](https://github.com/matiasvlevi/Dann/wiki/Matrix-Object)
 
-### set( matrix );
+# set( matrix );
 This function sets the matrix of a matrix object.
 
 
 - #### matrix <br/>
     A matrix formatted as an array containing arrays. The initial dimensions don't need to be the same as the new matrix dimensions.
 
-example:
+<br/><br/><br/>
+
+### Example
 
 ```js
 
