@@ -1,8 +1,6 @@
 [Back to Layer](https://github.com/matiasvlevi/Dann/wiki/Layer-Object)
 
-
-
-### feed( input , options );
+# feed( input , options );
 This function feeds data through the layer to obtain an output.
 
 
