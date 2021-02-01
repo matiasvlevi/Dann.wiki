@@ -31,7 +31,6 @@ const nn = new Dann(2,2);
 <br/><br/><br/>
 
 
-
 # Function properties
 
 ### Model Creation
@@ -62,6 +61,9 @@ const nn = new Dann(2,2);
 
 ### Debug
 - [log](https://github.com/matiasvlevi/Dann/wiki/Dann-log)
+
+# Static Function properties
+- [Dann.createFromObject](https://github.com/matiasvlevi/Dann/wiki/Dann-createFromObject) <br/>
 
 <br/>
 
