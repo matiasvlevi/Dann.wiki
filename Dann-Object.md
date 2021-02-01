@@ -57,13 +57,12 @@ const nn = new Dann(2,2);
 ### Save & load JSON
 - [applyToModel](https://github.com/matiasvlevi/Dann/wiki/Dann-applyToModel)<br/>
 - [dataObject](https://github.com/matiasvlevi/Dann/wiki/Dann-dataObject)<br/>
-
+    ###### Static
+- [createFromObject](https://github.com/matiasvlevi/Dann/wiki/Dann-createFromObject)<br/>
 
 ### Debug
 - [log](https://github.com/matiasvlevi/Dann/wiki/Dann-log)
 
-# Static Function properties
-- [Dann.createFromObject](https://github.com/matiasvlevi/Dann/wiki/Dann-createFromObject) <br/>
 
 <br/>
 
