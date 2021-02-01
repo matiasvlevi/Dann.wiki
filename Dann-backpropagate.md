@@ -1,3 +1,5 @@
+[Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
+
 ### backpropagate( input , target , options );
 Train the model's weights.
 
