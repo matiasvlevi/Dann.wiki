@@ -10,4 +10,4 @@ saves a json file containing information about the network and its current state
 |-	|-	|-	|
 | report 	| Boolean 	| If set to true,  it saves a csv report of the training process in `./savedDanns/name/report.csv`. 	|
 
-<br/>
+<br/><br/><br/><br/>
