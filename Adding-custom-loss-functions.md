@@ -6,7 +6,7 @@ Loss functions are stored in an Object value named `lossfuncs`. To add your own 
 lossfuncs.name = function;
 ```
 
-Here's an example with the pre-existing 'mse' loss function:
+Here's an example with the pre-existing `'mse'` loss function:
 
 ```js
 const dn = require('dannjs');     //nodejs only
