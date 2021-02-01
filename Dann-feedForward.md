@@ -1,4 +1,4 @@
-
+[Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
 ### feedForward( input , options );
 This function feeds data through the model to obtain an output.
