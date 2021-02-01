@@ -15,7 +15,9 @@ The ID of the HTML element in which to place the `<input>` element. If left unde
 * callback<br/>
 A function to be called when the model finished loading.
 
-ex:
+<br/><br/><br/>
+
+### Example
 ```js
 const nn = new Dann();
 //opens a DOM file selector
