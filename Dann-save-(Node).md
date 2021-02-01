@@ -5,7 +5,7 @@
 
  ##### Node version
 saves a json file containing information about the network and its current state in `./savedDanns/name/dannData.json.`
-- ###### options
+- #### options
 | Property 	| Type 	| Function 	|
 |-	|-	|-	|
 | report 	| Boolean 	| If set to true,  it saves a csv report of the training process in `./savedDanns/name/report.csv`. 	|
