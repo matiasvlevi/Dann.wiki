@@ -1,13 +1,13 @@
 [Back to Matrix](https://github.com/matiasvlevi/Dann/wiki/Matrix-Object)
 
-# insert( value , row , col );
+# insert( value , row , column );
 This function sets a specific value in the matrix.
 
 
 - #### value <br/>
     The value to be inserted into the specified coordinates in the matrix
 
-- #### col <br/>
+- #### column <br/>
     Column index
 
 - #### row <br/>
