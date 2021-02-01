@@ -1,4 +1,6 @@
-### log( options );
+[Back to Matrix](https://github.com/matiasvlevi/Dann/wiki/Matrix-Object)
+
+# log( options );
 Logs information about the matrix.
 
 
@@ -10,10 +12,10 @@ Logs information about the matrix.
 | decimals 	| Integer 	| The number of decimals the logged data is going to have. It is set to 3 by default. 	|
 | table 	| Boolean 	| Whether or not we want to print our matrix in the form of a table or a normal Matrix object log. 	|
 
-<br/>
+<br/><br/><br/>
 
 
-Example :
+### Example
 
 ```js
 
