@@ -1,5 +1,6 @@
+[Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
-### load( name , callback );
+# load( name , callback );
 
 
 ##### Node 
