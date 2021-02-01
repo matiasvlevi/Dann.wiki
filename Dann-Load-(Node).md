@@ -6,11 +6,11 @@
 ##### Node 
 Load a previously saved json file from ./savedDanns/. If the network's architechture is not the same, it is going to overwrite the Dann object.
 
-* name<br/>
-The name of the saved directory that holds the dann model.
+- #### name<br/>
+    The name of the saved directory that holds the dann model.
 
-* callback<br/>
-A function to be called when the model finished loading.
+- #### callback<br/>
+    A function to be called when the model finished loading.
 
 <br/><br/><br/>
 
