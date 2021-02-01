@@ -9,7 +9,7 @@ Pool functions are stored in an Object value named `poolfuncs` . To add your own
 poolfuncs.name = function;
 ```
 
-Here's an example with the pre-existing 'avgpool' pool function under a different name:
+Here's an example with the pre-existing `'avgpool'` pool function under a different name:
 
 ```js
 const dn = require('dannjs');     //nodejs only
