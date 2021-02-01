@@ -1,6 +1,6 @@
 [Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
-# load( varname , domID ,callback );
+# load( varname , domID , callback );
 
 
 ### Web Browser
