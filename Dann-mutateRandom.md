@@ -1,6 +1,6 @@
 [Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
-### mutateRandom( range , probability );
+# mutateRandom( range , probability );
 This function mutates each weights randomly. This is for Neuroevolution tasks.
 
 
