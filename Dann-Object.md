@@ -49,6 +49,10 @@ const nn = new Dann(2,2);
 - [mutateAdd](https://github.com/matiasvlevi/Dann/wiki/Dann-mutateAdd)<br/>
 - [mutateRandom](https://github.com/matiasvlevi/Dann/wiki/Dann-mutateRandom)
 
+### Save models in values
+- [applyToModel](https://github.com/matiasvlevi/Dann/wiki/Dann-applyToModel)<br/>
+- [dataObject](https://github.com/matiasvlevi/Dann/wiki/Dann-dataObject)<br/>
+
 ### Saving & Loading
 - [save (Browser) ](https://github.com/matiasvlevi/Dann/wiki/Dann-save-(Browser))<br/>
 - [save (Nodejs)](https://github.com/matiasvlevi/Dann/wiki/Dann-save-(Node))<br/>
