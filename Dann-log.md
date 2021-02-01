@@ -32,8 +32,8 @@ nn.log({struct:true});
 //log the weights in a table
 nn.log({weights:true,table:true});
 
-//log the gradients & round the values to 4 decimals
-nn.log({gradients:true,decimals:4});
+//log the biases & round the values to 10 decimals
+nn.log({biases:true,decimals:10});
 
 // nn.log({other options})
 ```
