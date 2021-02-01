@@ -1,4 +1,6 @@
-### insert( value , row , col );
+[Back to Matrix](https://github.com/matiasvlevi/Dann/wiki/Matrix-Object)
+
+# insert( value , row , col );
 This function sets a specific value in the matrix.
 
 
