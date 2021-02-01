@@ -1,3 +1,4 @@
+[Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
 ### addHiddenLayer( size , activation );
 Adds one hidden layer.
