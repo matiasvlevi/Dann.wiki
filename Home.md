@@ -1,15 +1,26 @@
-# Dannjs Documentation
+<br/><br/><br/>
+
+<div align="center">
+<p align="bottom">
+  <a href="https://dannjs.org/">
+    <img src="https://dannjs.org/logo.png" alt="Dannjs" height="80" />
+  </a>
+</p>
+<p style="maring:0px;position:relative;top:-65%">
+    <img src="https://dannjs.org/documentationImg.svg" alt="Dannjs" height="45" />
+</p>
+</div>
+
+- - - -
+
 <br/>
-Welcome to the Dannjs Documentation for v2.2.4
 
+- [Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)<br/>
+Neural Network Object.<br/>
 
-### Object Prototypes
+- [Layer](https://github.com/matiasvlevi/Dann/wiki/Layer-Object)<br/>
+Pooling layers.<br/>
 
-* [Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object) <br/>
-Neural Network Object.
+- [Matrix](https://github.com/matiasvlevi/Dann/wiki/Matrix-Object)<br/>
+Matrix Objects used by Layers & Dann models
 
-* [Layer](https://github.com/matiasvlevi/Dann/wiki/Layer-Object) <br/>
-Pooling layers.
-
-* [Matrix](https://github.com/matiasvlevi/Dann/wiki/Matrix-Object)<br/>
-Matrix Objects used by Dann models
