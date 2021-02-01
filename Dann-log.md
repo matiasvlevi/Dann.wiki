@@ -1,5 +1,6 @@
+[Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
-### log( options );
+# log( options );
 Displays information about the model in the console.
 
 - #### options (optional) <br/>
