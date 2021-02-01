@@ -4,7 +4,7 @@
 Applies a dannData object.
 
 - #### data <br/>
-     dannData object, you can get this object from a `yourmodel.dataObject();`.<br/> See docs [here]().
+     dannData object, you can get this object from a `yourmodel.dataObject();`.<br/> See docs [here](https://github.com/matiasvlevi/Dann/wiki/Dann-dataObject).
 
 <br/>
 
