@@ -15,7 +15,7 @@ This function sets a specific value in the matrix.
 
 <br/>
 
-example:
+### Example
 
 ```js
 const m1 = new Matrix(3,4);
