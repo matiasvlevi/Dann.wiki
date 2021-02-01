@@ -1,3 +1,5 @@
+[Back to Home](https://github.com/matiasvlevi/Dann/wiki/Home)
+
 ### Import
 ```js
 const Layer = require('dannjs').layer;
