@@ -1,3 +1,4 @@
+[Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 <br/>
 
 Activation functions written below are provided as default, see [how to add more](https://github.com/matiasvlevi/Dann/wiki/Adding-custom-activation-functions)
