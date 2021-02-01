@@ -7,3 +7,17 @@ This function mutates the weights by taking a percentage of the weight & adding 
     Percentage to add to each weight.
 
 <br/>
+
+### Example 
+
+```js
+const nn = new Dann(4,2);
+nn.makeWeights();
+
+nn.log({weights:true,table:true})
+
+// adding 5% of the weight to each weight.
+nn.mutateAdd(0.05);
+
+nn.log({weights:true,table:true})
+```
