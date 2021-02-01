@@ -1,6 +1,6 @@
 [Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
-### setLossFunction( lossfunc );
+# setLossFunction( lossfunc );
 Set the loss function of the model
 
 - #### lossfunc <br/>
