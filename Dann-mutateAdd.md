@@ -16,7 +16,7 @@ nn.makeWeights();
 
 nn.log({weights:true,table:true})
 
-// adding 5% of the weight to each weight.
+// weights add 5% of themselves.
 nn.mutateAdd(0.05);
 
 nn.log({weights:true,table:true})
