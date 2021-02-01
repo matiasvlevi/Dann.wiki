@@ -7,10 +7,10 @@ This function sets a specific value in the matrix.
 - #### value <br/>
     The value to be inserted into the specified coordinates in the matrix
 
-- #### row <br/>
+- #### col <br/>
     Column index
 
-- #### col <br/>
+- #### row <br/>
     Row index
 
 <br/>
