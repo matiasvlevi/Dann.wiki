@@ -1,5 +1,3 @@
-[Back to Layer](https://github.com/matiasvlevi/Dann/wiki/Layer-Object)
-
 ### Import
 ```js
 const Layer = require('dannjs').layer;
