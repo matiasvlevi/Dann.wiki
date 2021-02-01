@@ -1,6 +1,6 @@
 [Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
-### outputActivation( activation );
+# outputActivation( activation );
 Sets the activation function of the output
 
 - #### activation <br/>
