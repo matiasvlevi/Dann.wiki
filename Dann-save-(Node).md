@@ -3,7 +3,7 @@
 # save( name , options );
 
 
- ##### Node version
+ ### Node version
 saves a json file containing information about the network and its current state in `./savedDanns/name/dannData.json.`
 - #### options
 | Property 	| Type 	| Function 	|
