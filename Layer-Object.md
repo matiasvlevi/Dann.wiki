@@ -20,7 +20,7 @@ const l1 = new Layer('avgpool',16,2,2);
     A string representing the type of this layer.
 
 - #### subtype <br/>
-    A string representing the sub type of this layer.
+    A string representing the sub type of this layer. Can be `'pool'` for pooling layers or `'input'`, `'hidden'` and `'output'` for layers used by Dann models
 
 
 - #### sampleSize <br/>
