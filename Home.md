@@ -24,5 +24,5 @@ Neural Network Object.<br/>
 Pooling layers.<br/>
 
 - [Matrix](https://github.com/matiasvlevi/Dann/wiki/Matrix-Object)<br/>
-Matrix Objects used by Dann models
+Matrix Objects used by Layers & Dann models
 
