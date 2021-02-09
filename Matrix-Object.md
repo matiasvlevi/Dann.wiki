@@ -30,7 +30,8 @@ const m1 = new Matrix(4,4);
 - [insert](https://github.com/matiasvlevi/Dann/wiki/Matrix-insert) <br/>
 - [initiate](https://github.com/matiasvlevi/Dann/wiki/Matrix-initiate) <br/>
 - [set](https://github.com/matiasvlevi/Dann/wiki/Matrix-set)
-
+###### Static
+- [transpose](https://github.com/matiasvlevi/Dann/wiki/Matrix-transpose)
 #### Debug
 - [log](https://github.com/matiasvlevi/Dann/wiki/Matrix-log)
 
