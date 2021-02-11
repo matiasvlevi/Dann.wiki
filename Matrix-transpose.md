@@ -17,7 +17,7 @@ This static function transposes a matrix.
 const m1 = new Matrix(2,4);
 
 m1.log({table:true});
-const m2 = Matrix.insert(m1);
+const m2 = Matrix.transpose(m1);
 
 m2.log({table:true});
 ```
