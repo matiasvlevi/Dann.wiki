@@ -31,6 +31,9 @@ This function feeds data through the model to obtain an output.
 const nn = new Dann(4,2);
 nn.makeWeights();
 
-nn.feedForward([0,0,0,1],{log:true});
-//outputs 2 values
+let prediction = nn.feedForward([0,0,0,1],{log:true});
+
+//outputs an array of length 2
+console.log(prediction);
+
 ```
