@@ -7,7 +7,7 @@ These functions are represented below with `yhat` being the dannjs model predict
 <br/>
 
 ### bce
-Binary Cross Entropy Loss. This function is common in machine learning especially for classification tasks.
+Binary Cross Entropy Loss. This function is common in machine learning especially for classification tasks. This loss function is made for binary target outputs, it will not work properly if you set a target value as something other than `0` or `1`.
 
 Definition:
 <br/>
