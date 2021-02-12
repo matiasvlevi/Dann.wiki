@@ -22,9 +22,40 @@ Displays information about the model in the console.
 
 ### Example
 
+
+
+```js
+
+const nn =  new Dann(24,2);
+nn.addHiddenLayer(16,'siLU');
+nn.makeWeights();
+
+nn.outputActivation('tanH');
+
+nn.lr = 0.01;
+
+nn.log();
+```
+Outputs:
+```
+Dann NeuralNetwork:
+   Layers:
+     Input Layer:   24       
+     hidden Layer: 16  (siLU)
+     output Layer: 2  (tanH)
+   Other Values: 
+     Learning rate: 0.01
+     Loss Function: mse
+     Current Epoch: 0
+
+```
+
+### Here is how you specify options:
+
 ```js
 const nn = new Dann(16,1);
 nn.addHiddenLayer(8,'sigmoid');
+nn.makeWeights();
 
 //log the structure
 nn.log({struct:true});
