@@ -22,6 +22,7 @@ Displays information about the model in the console.
 
 # Example
 
+Creating a Dann model & logging it.
 ```js
 
 const nn =  new Dann(24,2);
