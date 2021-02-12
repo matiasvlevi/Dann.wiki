@@ -25,3 +25,22 @@ An object including specific properties.
 
 
 <br/>
+
+# Example
+
+```js
+//train 1 epoch
+for (data of dataset) {
+    nn.backpropagate(data.input,data.output);
+}
+```
+or here is another example
+```js
+//train 1 epoch
+for (data of dataset) {
+    nn.backpropagate([0,1],[1]);
+    nn.backpropagate([1,0],[1]);
+    nn.backpropagate([1,1],[0]);
+    nn.backpropagate([0,0],[0]);
+}
+```
