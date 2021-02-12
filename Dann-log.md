@@ -20,9 +20,7 @@ Displays information about the model in the console.
 
 <br/><br/>
 
-### Example
-
-
+# Example
 
 ```js
 
@@ -49,8 +47,9 @@ Dann NeuralNetwork:
      Current Epoch: 0
 
 ```
+<br/>
 
-### Here is how you specify options:
+#### Here is how you specify options:
 
 ```js
 const nn = new Dann(16,1);
