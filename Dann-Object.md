@@ -72,31 +72,20 @@ Here is a neural network training to solve XOR:
 ```js
 const Dann = require('dannjs').dann;  //nodejs only
 
-// XOR neural network
-const nn =  new Dann(2,1);
-nn.addHiddenLayer(4,'tanH');
-nn.outputActivation('sigmoid');
+// 128 input , 8 output Model with 3 hidden layers
+const nn =  new Dann(128,8);
+
+nn.addHiddenLayer(64,'leakyReLU');
+nn.addHiddenLayer(32,'leakyReLU');
+nn.addHiddenLayer(16,'tanH');
+
 nn.makeWeights();
-nn.lr = 0.1;
 
-// feeding data to the model before training
-nn.feedForward([0,0],{log:true});
-nn.feedForward([1,1],{log:true});
-nn.feedForward([0,1],{log:true});
-nn.feedForward([1,0],{log:true});
+nn.outputActivation('sigmoid');
+nn.setLossFunction('mae');
 
-// training the model
-const epoch = 10000;
-for (let e = 0; e < epoch; e++) {
-    nn.backpropagate([0,0],[0]);
-    nn.backpropagate([1,1],[0]);
-    nn.backpropagate([0,1],[1]);
-    nn.backpropagate([1,0],[1]);
-}
+nn.lr = 0.01;
 
-// feeding data to the model after training
-nn.feedForward([0,0],{log:true});
-nn.feedForward([1,1],{log:true});
-nn.feedForward([0,1],{log:true});
-nn.feedForward([1,0],{log:true});
+nn.log();
 ```
+
