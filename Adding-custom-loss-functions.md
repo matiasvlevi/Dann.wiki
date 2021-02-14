@@ -1,7 +1,14 @@
 [Back to Home](https://github.com/matiasvlevi/Dann/wiki)
 <br/>
 
-Loss functions are stored in an Object value named `lossfuncs`. To add your own function, add a new Object property referencing the function you want to add.
+Loss functions are stored in an Object value named `lossfuncs`. <br/> For nodejs require the object like so:
+
+```js
+const lossfuncs = require('dannjs').lossfuncs;
+```
+
+To add your own function, add a new object property with the function you want to add. The name of the property is the name the Dann model is going to use to refer to the function.
+
 ```js
 lossfuncs.name = function;
 ```
