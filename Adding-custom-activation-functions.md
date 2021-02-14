@@ -4,7 +4,7 @@
 Activation functions are stored in an object value named `activations`. It is set as a global value for in the browser. <br/> For nodejs you can require it like so:
 
 ```js
-const dn = require('dannjs').activations;
+const activations = require('dannjs').activations;
 ```
 
 
