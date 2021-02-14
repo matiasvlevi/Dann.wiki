@@ -2,8 +2,14 @@
 
 <br/>
 
-Pool functions are stored in an Object value named `poolfuncs` . To add your own function, add a new Object property referencing the function you want to add.
+Pool functions are stored in an Object value named `poolfuncs`. In the browser, it is set as a global value. <br/> For nodejs you can require such object like so:
+```js
+const dn = require('dannjs');
+const poolfuncs = dn.poolfuncs;
+```
+<br/>
 
+To add your own function, add a new Object property referencing the function you want to add.
 
 ```js
 poolfuncs.name = function;
