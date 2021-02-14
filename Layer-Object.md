@@ -30,7 +30,7 @@ const l1 = new Layer('avgpool',16,2,2);
     The number of jumps the sample is going to perform for each iteration.
 
 - #### poolfunc <br/>
-    The function this pooling layer uses to process a sample as an array into a numeric output. ex: avgpool, maxpool. See available pooling functions [Here](https://github.com/matiasvlevi/Dann/wiki/pool-functions).
+    The function this pooling layer uses to process a sample as an array into a numeric output. ex: avg, max. See available pooling functions [Here](https://github.com/matiasvlevi/Dann/wiki/pool-functions).
 <br/><br/><br/>
 
 ### Functions
