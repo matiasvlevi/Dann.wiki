@@ -7,8 +7,7 @@ These functions below are provided by default, see [how to add more](https://git
 <br/>
 
 ### avgpool
-Averages values in the list.
-
+Averages values in the list.<br/>
 Definition:
 
 <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} P(k) = \frac{1}{n}\sum_{i=0}^{n} k_i" />
@@ -16,8 +15,7 @@ Definition:
 <br/>
 
 ### maxpool
-Takes the biggest value in the list.
-
+Takes the largest value in the list.<br/>
 Definition:
 
 <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} P(k) = max(k)}" />
@@ -25,8 +23,7 @@ Definition:
 <br/>
 
 ### minpool
-Takes the smallest value in the list.
-
+Takes the smallest value in the list.<br/>
 Definition:
 
 <img src="https://latex.codecogs.com/svg.latex?\%20{\color{white} P(k) = min(k)}" />
