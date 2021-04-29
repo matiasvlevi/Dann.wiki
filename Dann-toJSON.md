@@ -1,7 +1,7 @@
 [Back to Dann](https://github.com/matiasvlevi/Dann/wiki/Dann-Object)
 
 # toJSON( );
-Applies a dannData object.
+Gets a dannData object.
 
 - #### returns<br/>
      model data json object, you can apply it to a model with `yourmodel.fromJSON();`.<br/> See docs [here](https://github.com/matiasvlevi/Dann/wiki/Dann-fromJSON).
