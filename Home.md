@@ -13,6 +13,8 @@
 
 - - - -
 
+
+This documentation is deprecated, see new docs on [here](https://dannjs.org/docs)
 <br/>
 
 ### Object Prototypes
