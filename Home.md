@@ -14,7 +14,7 @@
 - - - -
 
 
-This documentation is deprecated, see new docs [here](https://dannjs.org/docs)
+This documentation is deprecated, see new docs [here](https://dannjs.org/docs/classes/Dann)
 <br/>
 
 ### Object Prototypes
